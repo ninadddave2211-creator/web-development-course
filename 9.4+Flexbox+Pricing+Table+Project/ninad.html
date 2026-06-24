@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sono:wght@400;700&display=swap" rel="stylesheet">
+    <title>Pricing Table</title>
+    <style>
+        body {
+            font-family: 'Sono', sans-serif;
+        }
+        .container {
+            display:flex;
+            gap:20px;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+        .basic, .standard, .premium {
+            width:300px;
+            background-color:#f2f2f2;
+            padding:20px;
+            border-radius:5px;
+            text-align:center;
+        }
+        button{
+            background-color:rgb(255, 128, 0);
+            border-radius:5px;
+        }
+
+        footer{
+            text-align:right;
+            text-decoration:underline;
+            font-size:10px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="basic">
+            <h3>Basic</h3>
+            <h1>$11.99/month</h1>
+            <p>✅ 10GB Storage</p>
+            <p>✅ 1 User</p>
+            <p>🚫 Support</p>
+            <button>Sign Up</button>
+        </div>
+            
+        <div class="standard">
+            <h3>Standard</h3>
+            <h1>$19.99/month</h1>
+            <p>✅ 50GB Storage</p>
+            <p>✅ 5 Users</p>
+            <p>✅ Phone & Email Support</p>
+            <button>Sign Up</button>
+        </div>
+
+        <div class="premium">
+            <h3>Premium</h3>
+            <h1>$49.99/month</h1>
+            <p>✅ 100GB Storage</p>
+            <p>✅ 10 Users</p>
+            <p>✅ 24/7 Support</p>
+            <button>Sign Up</button>
+        </div>
+    </div>
+    <footer> Contact me for more information </footer>
+</body>
+</html>
